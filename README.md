@@ -75,6 +75,24 @@ An independent research initiative connecting AI-related incidents, evidence, ha
 
 *NETRA is an ongoing independent research initiative. Its independent human validation remains in progress.*
 
+## 📈 Side Project
+
+### Live OI Dashboard — NSE Options Analytics
+
+A free, self-hosted open interest dashboard for Indian options (NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, NIFTYNXT50 and F&O stocks).
+
+**What it covers:**
+- Open interest, change in OI and buildup by timeframe (1m to 3h)
+- Put-Call Ratio, Max Pain and Gamma Exposure
+- Option chain with IV and Greeks
+- Multi-strike OI and volume comparison, symbol search, 30-second refresh
+
+**Built with:** Python, Flask, SQLite, JavaScript, Chart.js
+
+📂 [Source Repository](https://github.com/krunal6649/nifty-live-oi-dashboard)
+
+*Early version, tested with sample data. Not trading advice.*
+
 ## 🌍 Collaboration
 
 Open to:
